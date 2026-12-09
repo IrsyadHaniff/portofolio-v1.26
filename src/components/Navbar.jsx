@@ -21,7 +21,7 @@ export default function Navbar() {
   return (
     <header className={`navbar${scrolled ? ' navbar-scrolled' : ''}`}>
       <a className="nav-brand" href="#home">
-        hanif<sup>®</sup>
+        IHM <sup>™</sup>
       </a>
 
       {/* Desktop nav (hidden on small screens — BottomNav takes over) */}
