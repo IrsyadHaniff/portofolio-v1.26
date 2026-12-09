@@ -1,7 +1,7 @@
 {
-  "name": "hanif-minimal-luxury-portfolio",
+  "name": "hanif-portfolio",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.26.1",
   "type": "module",
   "scripts": {
     "dev": "vite",
