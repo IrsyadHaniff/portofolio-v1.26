@@ -220,7 +220,7 @@ export default function Projects() {
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.7, delay: 0.2 }}
         >
-          A collection of projects where ideas meet thoughtful execution.
+          A few projects I've designed, built, and learned from.
         </motion.p>
       </div>
 

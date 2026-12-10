@@ -64,23 +64,19 @@ export default function About() {
 
           <RevealText delay={2}>
             <h2 className="about-statement">
-              I turn complex ideas into{' '}
-              <span className="about-statement-accent">simple, useful</span>{' '}
-              and memorable digital experiences.
+              Research-driven design, carefully built into code.
             </h2>
           </RevealText>
 
           <RevealText delay={3}>
             <p className="about-body">
-              Saya percaya desain yang baik bukan hanya tentang bagaimana sesuatu terlihat,
-              tetapi juga bagaimana sesuatu bekerja dan dirasakan. Setiap detail adalah sebuah
-              keputusan, dan setiap keputusan membentuk pengalaman.
+              Saya mahasiswa Universitas Bina Sarana Informatika jurusan Teknologi Informasi yang memiliki minat di dunia Teknologi &amp; Jaringan. Saya terbiasa meriset kebutuhan pengguna terlebih dahulu, merancang tampilannya di Figma, lalu mengimplementasikannya.
             </p>
           </RevealText>
 
           <RevealText delay={4}>
             <div className="about-tags">
-              {['Web Development', 'UI/UX Design', 'Research & Ideation', 'React.js', 'Figma'].map(t => (
+              {['Web Development', 'UI/UX Design', 'IT Support', 'Database Administrator', 'Research & Ideation'].map(t => (
                 <span key={t} className="about-tag">{t}</span>
               ))}
             </div>

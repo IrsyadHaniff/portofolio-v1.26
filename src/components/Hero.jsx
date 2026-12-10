@@ -97,7 +97,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.55 }}
         >
-          Web Developer &amp; UI/UX Designer
+          Junior Web Developer &amp; UI/UX Designer
         </motion.p>
 
         <motion.p
@@ -106,7 +106,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.68 }}
         >
-          Merancang &amp; membangun pengalaman digital yang menggabungkan desain bermakna dengan teknologi fungsional.
+          Dari wireframe sampai kode, mengubah masalah nyata jadi antarmuka yang jelas &amp; fungsional.
         </motion.p>
 
         <motion.div
@@ -116,7 +116,7 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.82 }}
         >
           <MapPin size={11} />
-          <span>Jakarta, Indonesia</span>
+          <span>Kota Tangerang, Indonesia</span>
         </motion.div>
 
         <motion.div

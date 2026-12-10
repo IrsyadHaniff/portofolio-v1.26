@@ -5,14 +5,14 @@ import { Code2, Figma, Lightbulb, BookOpen } from 'lucide-react';
 const timeline = [
   {
     year: '2026 — NOW',
-    title: 'Information Technology',
+    title: 'Study',
     place: 'Universitas Bina Sarana Informatika',
     desc: 'Exploring web development, UI/UX, and digital product experiences.',
   },
   {
-    year: '2026',
-    title: 'Web Development Intern',
-    place: 'Kementerian ATR/BPN — BPSDM',
+    year: 'Juli - September 2026',
+    title: 'Internship',
+    place: 'Kementerian ATR/BPN - BPSDM',
     desc: 'Contributed to a web-based dashboard for monitoring training and alumni data.',
   },
   {
