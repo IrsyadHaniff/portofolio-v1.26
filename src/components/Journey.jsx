@@ -2,14 +2,22 @@ import React, { useRef, useState } from 'react';
 import { motion, useInView } from 'framer-motion';
 import {
   Code2,
-  Figma,
+  PenTool,
   Lightbulb,
   BookOpen,
   GraduationCap,
   Briefcase,
   Sparkles,
   UsersRound,
-  Award,
+  Certificate,
+  Database,
+  BookOpenText,
+  DiagramFlowVertical,
+  MonitorCog,
+  Server,
+  Globe,
+  Router,
+  SquareSparkles,
 } from 'lucide-react';
 
 const educationItems = [
@@ -59,11 +67,11 @@ const experienceItems = [
     subtitle: 'Melalukan Analisis Skalabilitas Perangkat lunak, Menggunakan MySQL sebagai database.',
     badge: 'Bootcamp/Course',
     year: 'Oct 2026',
-    icon: Award,
+    icon: Certificate,
   },
   {
     id: 'beginning',
-    institution: 'HTML · CSS · JavaScript',
+    institution: 'HTML · CSS · JavaScript · Laravel · React',
     role: 'Curiosity Became a Craft',
     subtitle: 'Self-Taught Web & Interface Exploration',
     badge: 'Foundation',
@@ -73,10 +81,19 @@ const experienceItems = [
 ];
 
 const tools = [
-  { icon: Code2, label: 'Development' },
-  { icon: Figma, label: 'UI / UX' },
-  { icon: Lightbulb, label: 'Research' },
-  { icon: BookOpen, label: 'Learning' },
+  { icon: Code2, label: 'Visiual Studio Code' },
+  { icon: PenTool, label: 'Figma' },
+  { icon: Lightbulb, label: 'Google' },
+  { icon: Database, label: 'MySQL - PostgreSQL' },
+  { icon: MonitorCog, label: 'Laravel' },
+  { icon: MonitorCog, label: 'React' },
+  { icon: Globe, label: 'Html - CSS - Javascript' },
+  { icon: Server, label: 'Firebase' },
+  { icon: Router, label: 'MikroTik' },
+  { icon: SquareSparkles, label: 'Google APP Script' },
+  { icon: DiagramFlowVertical, label: 'Flowchart | Draw io' },
+  { icon: BookOpen, label: 'Microsoft Word' },
+  { icon: BookOpenText, label: 'Microsoft Excel' },
 ];
 
 function TimelineColumn({ title, items, delay = 0 }) {

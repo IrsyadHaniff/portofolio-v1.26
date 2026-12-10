@@ -91,10 +91,10 @@ export default function App() {
         </main>
 
         <footer className="site-footer section-pad">
-          <a className="footer-brand" href="#home">hanif<sup>®</sup></a>
+          <a className="footer-brand" href="#home">IHM<sup>™</sup></a>
           <span className="footer-tagline">DESIGNED WITH INTENTION. BUILT WITH CARE.</span>
           <a href="#home" className="footer-top">BACK TO TOP ↑</a>
-          <span className="footer-copy">© 2026 HANIF</span>
+          <span className="footer-copy">© 2026 IHM</span>
         </footer>
 
         {/* Bottom nav — always rendered, animates in after scroll */}
